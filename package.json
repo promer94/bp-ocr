@@ -9,17 +9,17 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "^1.0.22",
-    "@aws-sdk/client-s3": "^3.914.0",
+    "@ai-sdk/openai-compatible": "^2.0.19",
+    "@aws-sdk/client-s3": "^3.975.0",
     "@aws-sdk/lib-storage": "^3.914.0",
     "@aws-sdk/s3-request-presigner": "^3.914.0",
-    "@t3-oss/env-nextjs": "^0.13.8",
+    "@t3-oss/env-nextjs": "^0.13.10",
     "ai": "^5.0.76",
-    "hono": "^4.10.2",
-    "next": "16.0.10",
-    "react": "19.2.1",
-    "react-dom": "19.2.0",
-    "zod": "^4.1.12"
+    "hono": "^4.11.6",
+    "next": "16.1.5",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.15",
@@ -29,7 +29,7 @@
     "eslint": "^9.38.0",
     "eslint-config-next": "16.0.0",
     "eslint-plugin-better-tailwindcss": "^3.7.10",
-    "tailwindcss": "^4.1.15",
+    "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3"
   }
 }
